@@ -1,4 +1,4 @@
-# Retail Sales & Customer Segmentation Analysis
+# Retail Profit leakage and Margin Recovery Analysis
 
 Built an end-to-end retail sales analytics project analyzing $2.30M in revenue and $286K in profit across 5,009 orders using SQL, RFM customer segmentation, and Power BI. Uncovered critical profit leaks from excessive discounting and loss-making product categories, while identifying high-value Champions and churn risks to drive actionable business growth.
 
